@@ -1,0 +1,6 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","3648","Realizar compra","","Mon Aug 18 17:00:07 BRT 2025","broken","Mon Aug 18 17:00:10 BRT 2025","","Conectando no site de compras","Conectando no site de compras","Realizar compra"
+"","16566","Cadastro com sucesso","","Mon Aug 18 16:59:37 BRT 2025","passed","Mon Aug 18 16:59:53 BRT 2025","","Conectando no site de compras","Conectando no site de compras","Cadastro com sucesso"
+"","5029","Cadastro com email/usuário já existente","","Mon Aug 18 16:59:53 BRT 2025","passed","Mon Aug 18 16:59:58 BRT 2025","","Conectando no site de compras","Conectando no site de compras","Cadastro com email/usuário já existente"
+"","3559","Realizar Login com sucesso","","Mon Aug 18 16:59:58 BRT 2025","broken","Mon Aug 18 17:00:02 BRT 2025","","Conectando no site de compras","Conectando no site de compras","Realizar Login com sucesso"
+"","4703","Realizar Login com falha","","Mon Aug 18 17:00:02 BRT 2025","broken","Mon Aug 18 17:00:07 BRT 2025","","Conectando no site de compras","Conectando no site de compras","Realizar Login com falha"

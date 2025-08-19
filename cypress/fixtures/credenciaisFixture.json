@@ -1,0 +1,19 @@
+{
+  "users": {
+      "emailLogin": "daninagayama@gmail.com",
+      "emailInvalido": "usuarioInvalido"  
+  },
+
+  "passwords":{
+      "passLogin_valido": "Teste123456",
+      "passLogin_invalido": "123456"
+   },
+
+   "cartaocredito":{
+       "nomeCart": "Daniele A Nagayama",
+       "numCartao": "123456781234",
+       "cCvc": 123,
+       "dtvencMes": "04",
+       "dtvencAno": "2030"   
+   }
+}
